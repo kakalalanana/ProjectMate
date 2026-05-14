@@ -1,0 +1,144 @@
+{
+  "categories": [
+    {
+      "id": "3bd20cfc-90c5-40d0-a8e7-585e79ca8ec1",
+      "name": "😎项目软件",
+      "parent": null
+    },
+    {
+      "id": "18039687-1639-4865-9c5f-dab749f49d4d",
+      "name": "🤩项目工具",
+      "parent": null
+    },
+    {
+      "id": "3e6cbede-8d60-41e3-9dae-3ac653dd1532",
+      "name": "school",
+      "parent": null
+    },
+    {
+      "id": "4cec7e35-1828-41f3-b2dd-d844e146ec44",
+      "name": "基础project",
+      "parent": null
+    },
+    {
+      "id": "85c58d5a-1560-4258-9dc9-90882b26bf61",
+      "name": "🌈MyProject",
+      "parent": null
+    }
+  ],
+  "projects": [
+    {
+      "id": "7d763628-98d0-43a4-8589-859310815b17",
+      "name": "普罗杰梅特ProjectMate",
+      "path": "D:/Fileeeeeeeeeee/study/learn_computertttttttttttt/py_learn/ProjectMate",
+      "color": "#ff4757",
+      "remark": "一款功能强大的本地项目管理工具，基于 Python + PySide6 开发，为开发者提供直观、高效的项目管理体验。",
+      "cat_id": "85c58d5a-1560-4258-9dc9-90882b26bf61",
+      "created_at": "2026-04-04T18:28:22",
+      "cover": "res\\images\\a8113dee-190b-4882-9820-189f0d0a97e2.png",
+      "softwares": [],
+      "development_softwares": []
+    },
+    {
+      "id": "a835e90a-0922-43d6-926d-4a2c4a75ee78",
+      "name": "android 基础",
+      "path": "D:/Fileeeeeeeeeee/study/learn_computertttttttttttt/android_learn/MyApplication",
+      "color": "#ffa502",
+      "remark": "能正常启动的项目基础",
+      "cat_id": "4cec7e35-1828-41f3-b2dd-d844e146ec44",
+      "cover": "res\\images\\98aa763e-2d23-4fe8-8550-cd65389b8c98.JPEG",
+      "created_at": "2026-04-04T20:07:20",
+      "softwares": [],
+      "development_softwares": []
+    },
+    {
+      "id": "1cecedf6-56fe-4c59-a9c3-1c4bc1cdd957",
+      "name": "PixSpace",
+      "path": "D:/Fileeeeeeeeeee/study/project/PixSpace",
+      "color": "#ffd32a",
+      "remark": "PixSpace 是一款基于 Spring Boot + Vue 技术栈构建的智能图片管理平台，支持图片上传、标签管理、图片筛选、图片编辑等核心功能，同时提供用户端和管理端两套操作界面，满足普通用户图片管理和管理员系统管控的双重需求。",
+      "cat_id": "4cec7e35-1828-41f3-b2dd-d844e146ec44",
+      "created_at": "2026-04-05T13:38:57",
+      "cover": "",
+      "softwares": [],
+      "development_softwares": []
+    },
+    {
+      "id": "fa19e6dd-b127-4713-a592-f504b1165442",
+      "name": "塔斯克诺特TaskNote",
+      "path": "D:/Fileeeeeeeeeee/study/learn_computertttttttttttt/py_learn/TaskNote",
+      "color": "#ff4757",
+      "remark": "TaskNote 是一个基于 PySide6 开发的专业任务时间管理应用，采用深色主题设计，提供直观的用户界面和丰富的功能。它帮助用户高效管理任务、规划时间、追踪工作进度，提升工作效率。",
+      "cat_id": "85c58d5a-1560-4258-9dc9-90882b26bf61",
+      "created_at": "2026-04-05T13:50:30",
+      "cover": "res\\images\\b7028830-fc58-44e2-8a6c-5f3da8ad517b.png",
+      "softwares": [],
+      "development_softwares": [
+        "744dea47-7762-4a61-9966-5bc173de0276"
+      ]
+    },
+    {
+      "id": "6fb80033-a0d3-4456-b968-c26c96b6f7e2",
+      "name": "大三下php",
+      "path": "D:/Fileeeeeeeeeee/study/3down_php",
+      "color": "#ff4757",
+      "remark": "http://web.oo/",
+      "cat_id": "3e6cbede-8d60-41e3-9dae-3ac653dd1532",
+      "created_at": "2026-04-07T08:28:08",
+      "cover": "res\\images\\fead4e44-2098-4530-a6c2-97c8812531b9.png",
+      "softwares": [
+        "866420eb-4be4-4abd-8268-fe571b816f5f",
+        "45d23002-dde1-48bc-9b48-b624dde570fe"
+      ],
+      "development_softwares": [
+        "a1b3e3fe-d6d3-4ecf-9d23-12aae264e710"
+      ]
+    }
+  ],
+  "splitter_sizes": [
+    141,
+    810
+  ],
+  "layout_mode": "list",
+  "color_labels": {
+    "#ff4757": "win+py",
+    "#ffa502": "Android+java",
+    "#ffd32a": "springboot+veu"
+  },
+  "search_history": [],
+  "project_order": [
+    "7d763628-98d0-43a4-8589-859310815b17",
+    "a835e90a-0922-43d6-926d-4a2c4a75ee78"
+  ],
+  "softwares": [
+    {
+      "id": "e75f100d-d4af-4785-bcb1-3687e5592f7d",
+      "name": "Trae CN",
+      "path": "D:\\softttttttttttttttt\\Trae\\Trae\\Trae CN\\Trae CN.exe"
+    }
+  ],
+  "associated_softwares": [
+    {
+      "id": "866420eb-4be4-4abd-8268-fe571b816f5f",
+      "name": "小皮phpstudy_pro",
+      "path": "D:\\softttttttttttttttt\\phpStudy\\phpStudy_64_exe\\COM\\phpstudy_pro.exe"
+    },
+    {
+      "id": "45d23002-dde1-48bc-9b48-b624dde570fe",
+      "name": "网站站点FlashFXP",
+      "path": "D:\\softttttttttttttttt\\PHPMySQL\\FlashFXP_exe\\FlashFXP\\flashfxp.exe"
+    }
+  ],
+  "development_softwares": [
+    {
+      "id": "744dea47-7762-4a61-9966-5bc173de0276",
+      "name": "Trae CN",
+      "path": "D:\\softttttttttttttttt\\Trae\\Trae\\Trae CN\\Trae CN.exe"
+    },
+    {
+      "id": "a1b3e3fe-d6d3-4ecf-9d23-12aae264e710",
+      "name": "VS Code",
+      "path": "D:\\softttttttttttttttt\\Microsoft VS Code\\Code.exe"
+    }
+  ]
+}
